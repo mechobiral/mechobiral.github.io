@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  *:focus {
+    @apply outline-2 outline-zinc-200;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-1 bg-zinc-900
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-600
+  }
+
+  ::selection {
+    @apply bg-sky-300/20
+  }
+
+  html {
+    @apply scroll-smooth
+  }
+
+  body {
+    @apply bg-zinc-800 text-zinc-300
+  }
+
+  button {
+    @apply active:scale-90;
+  }
+
+  a {
+    @apply text-sky-300 hover:underline
+  }
+}
