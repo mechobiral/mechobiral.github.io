@@ -1,3 +1,4 @@
+import { useState } from "react"
 import { GraduationCap, PencilSparkles, User, BriefcaseBusiness, CircleUser } from "lucide-react"
 
 function Home() {
@@ -61,18 +62,37 @@ function Home() {
     }
   ]
 
+  const [readMore, setReadMore] = useState(false)
 
   return (
     <div className="md:w-2xl lg:w-3xl mx-auto">
       {/* About */}
-      <section id="about" className="px-8 md:px-12 py-6 md:py-8">
+      <section id="about" className="px-12 py-6 md:py-8">
         <h2 className="text-lg md:text-xl font-medium mb-4 flex items-center gap-2 text-zinc-200">
           <User size={24} />
           About Me
         </h2>
-        <p className="text-justify">
-          Hello! I'm Mehedi Rahman Mahi <span className="text-sm">(alias: <i>mechobiral</i>)</span>, a passionate engineer and FOSS enthusiast. I've been into Linux and FOSS since high school. I enjoy the process of developing an idea to a functional product.
-        </p>
+        <div className="text-justify space-y-2">
+          <p>
+            Hello! I'm Mehedi Rahman Mahi <span className="text-sm">(alias: <i>mechobiral</i>)</span>, a passionate engineer and FOSS enthusiast. I've been into Linux and FOSS since high school. I enjoy the process of developing an idea to a functional product. &nbsp;
+            
+            
+            {readMore===false && (
+              <span
+                className="text-sky-300 hover:underline cursor-pointer text-sm"
+                onClick={() => setReadMore(true)}
+                >
+                Read more...
+              </span>
+            )}
+          </p>
+
+          {readMore && (
+            <p>
+              Will write something here later ;)
+            </p>
+          )}
+        </div>
 
         <a
           href="#"
@@ -85,7 +105,7 @@ function Home() {
       </section>
 
       {/* Skills */}
-      <section id="skills" className="px-8 md:px-12 py-6 md:py-8">
+      <section id="skills" className="px-12 py-6 md:py-8">
         <h2 className="text-lg md:text-xl font-medium mb-4 flex items-center gap-2 text-zinc-200">
           <PencilSparkles size={20} />
           Skills
@@ -118,7 +138,7 @@ function Home() {
       </section>
 
       {/* Profiles */}
-      <section id="profiles" className="px-8 md:px-12 py-6 md:py-8">
+      <section id="profiles" className="px-12 py-6 md:py-8">
         <h2 className="text-lg md:text-xl font-medium mb-4 flex items-center gap-2 text-zinc-200">
           <CircleUser size={24} />
           Profiles
@@ -140,7 +160,7 @@ function Home() {
       </section>
 
       {/* Work */}
-      <section id="work" className="px-8 md:px-12 py-6 md:py-8">
+      <section id="work" className="px-12 py-6 md:py-8">
         <h2 className="text-lg md:text-xl font-medium mb-4 flex items-center gap-2 text-zinc-200">
           <BriefcaseBusiness size={24} />
           Work Experience
@@ -161,7 +181,7 @@ function Home() {
       </section>
 
       {/* Education */}
-      <section id="education" className="px-8 md:px-12 py-6 md:py-8">
+      <section id="education" className="px-12 py-6 md:py-8">
         <h2 className="text-lg md:text-xl font-medium mb-4 flex items-center gap-2 text-zinc-200">
           <GraduationCap size={24} />
           Education

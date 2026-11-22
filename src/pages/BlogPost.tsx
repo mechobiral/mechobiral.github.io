@@ -19,14 +19,15 @@ function BlogPost() {
   }
 
   return (
-    <main className="max-w-3xl mx-auto px-6 py-12">
+    <main className="md:w-2xl lg:w-3xl mx-auto px-12 py-6 md:py-8">
+      <button>
       <Link to="/blog">
         <ChevronLeft
-          size={28}
-          className="p-1 bg-zinc-300 text-zinc-700 rounded-full"
-
+          size={36}
+          className="p-2 bg-zinc-300 text-zinc-700 rounded-full"
         />
       </Link>
+      </button>
 
       <article className="prose-base prose-invert prose-zinc mt-8 max-w-none text-justify">
         <ReactMarkdown

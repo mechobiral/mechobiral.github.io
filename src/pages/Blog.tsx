@@ -11,9 +11,9 @@ function Blogs() {
           Blogs
         </h2>
 
-        <div className="space-y-8">
+        <div className="space-y-2">
           {blogs.map((blog) => (
-            <article key={blog.slug} className="hover:bg-zinc-800 rounded-lg px-6 py-4">
+            <article key={blog.slug} className="hover:bg-zinc-800 rounded-lg px-6 py-4 group">
               <Link
                 to={`/blogs/${blog.slug}`}
                 className="text-lg font-medium hover:underline"
@@ -33,7 +33,7 @@ function Blogs() {
                 {blog.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="text-xs bg-zinc-800 px-2 py-1 rounded"
+                    className="text-xs bg-zinc-800 px-2 py-1 rounded group-hover:bg-zinc-700"
                   >
                     {tag}
                   </span>

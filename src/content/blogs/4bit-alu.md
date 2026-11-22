@@ -86,7 +86,7 @@ B is passed through XOR gates (controlled by $S_0$ or subtract signal) to invert
 
 Result: $S = A − B = A + (~B + 1)$
 
-### 5. NOT ($S_2S_1S_0$ = 100$)
+### 5. NOT ($S_2S_1S_0 = 100$)
 Each bit of A is inverted by a NOT gate.
 
 NOT: $S$ = bitwise $~A$ (B is ignored)

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Playwrite+US+Trad:wght@100..400&display=swap');
 @import "tailwindcss";
 @import "highlight.js/styles/atom-one-dark.css";
 @import "katex/dist/katex.min.css";
@@ -7,8 +7,10 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: 'Inter', 'Hind Siliguri', sans-serif;
+  /* Fonts */
+  --font-sans: 'Inter', 'Anek Bangla', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
+  --font-fancy: 'Playwrite US Trad', sans-serif;
 }
 
 @layer base {
@@ -28,6 +30,14 @@
     @apply bg-zinc-600
   }
 
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-zinc-500;
+  }
+
+  ::-webkit-scrollbar-thumb:active {
+    @apply bg-zinc-400;
+  }
+
   ::selection {
     @apply bg-sky-300/20
   }
@@ -41,10 +51,20 @@
   }
 
   button {
-    @apply active:scale-90;
+    @apply active:scale-90 duration-100;
   }
 
   a {
     @apply text-sky-300 hover:underline
+  }
+}
+
+@layer utilities {
+  .katex {
+    font-size: 1em !important; /* Use em, rem, or px */
+  }
+
+  .hljs {
+    @apply bg-zinc-800! rounded-md;
   }
 }
