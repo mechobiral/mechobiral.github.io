@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { blogs } from "../lib/blogs";
+import { blogs } from "../lib/blog";
 import { Pencil } from "lucide-react";
 
 function Blogs() {
@@ -15,7 +15,7 @@ function Blogs() {
           {blogs.map((blog) => (
             <article key={blog.slug} className="hover:bg-zinc-800 rounded-lg px-6 py-4 group">
               <Link
-                to={`/blogs/${blog.slug}`}
+                to={`/blog/${blog.slug}`}
                 className="text-lg font-medium hover:underline"
               >
                 {blog.title}

@@ -1,6 +1,6 @@
 import fm from "front-matter";
 
-const modules = import.meta.glob("/src/content/blogs/*.md", {
+const modules = import.meta.glob("/src/content/blog/*.md", {
   eager: true,
   query: "?raw",
   import: "default",

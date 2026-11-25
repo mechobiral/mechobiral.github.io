@@ -74,8 +74,7 @@ function Home() {
         </h2>
         <div className="text-justify space-y-2">
           <p>
-            Hello! I'm Mehedi Rahman Mahi <span className="text-sm">(alias: <i>mechobiral</i>)</span>, a passionate engineer and FOSS enthusiast. I've been into Linux and FOSS since high school. I enjoy the process of developing an idea to a functional product. &nbsp;
-            
+            Hello! I'm Mehedi Rahman Mahi <span className="text-sm">(alias: <i>mechobiral</i>)</span>, an engineering student, programmer, and FOSS enthusiast with a strong interest in understanding how tech stuffs work under the hood. I've been exploring Linux and open-source software since high school. I enjoy turning ideas into functional projects, experimenting with different technologies, and solving problems through code.&nbsp;
             
             {readMore===false && (
               <span
@@ -88,9 +87,15 @@ function Home() {
           </p>
 
           {readMore && (
-            <p>
-              Will write something here later ;)
-            </p>
+            <>
+              <p>
+                My interests span software development, data structures and algorithms, systems programming, and digital electronics. I'm currently focused on strengthening my fundamentals, improving my problem-solving skills, and learning to build reliable, production-grade software.
+              </p>
+
+              <p>
+                Outside of programming, I enjoy exploring new concepts, experimenting with technology, and learning things that happen to catch my curiosity.
+              </p>
+            </>
           )}
         </div>
 

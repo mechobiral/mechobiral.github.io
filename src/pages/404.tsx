@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom"
+
 function NotFound() {
   return (
     <main className="flex items-center justify-center px-8 py-16">
@@ -10,12 +12,12 @@ function NotFound() {
           The page you are looking for does not exist or may have been moved.
         </p>
 
-        <a
-          href="/"
+        <Link
+          to="/"
           className="mt-6 inline-flex items-center gap-2 rounded-full bg-zinc-300 px-4 py-2 text-sm font-medium text-zinc-800 no-underline transition-colors duration-300 hover:bg-zinc-100 hover:no-underline"
         >
           Back to home
-        </a>
+        </Link>
       </section>
     </main>
   )

@@ -1,5 +1,5 @@
 ---
-title: Factory Machines - CSES সমাধান
+title: CSES - Factory Machines সমাধান
 date: 2026-11-21
 description: CSES Problemset এর Factory Machines প্রবলেমটির সমাধান আলোচনা
 tags:

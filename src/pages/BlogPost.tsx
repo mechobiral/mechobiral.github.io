@@ -2,10 +2,10 @@ import { useParams, Link } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
-import { blogs } from "../lib/blogs";
+import { blogs } from "../lib/blog.ts";
 import rehypeHighlight from "rehype-highlight";
 import { ChevronLeft } from "lucide-react";
-import NotFound from "./NotFound";
+import NotFound from "./404.tsx";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 
@@ -29,7 +29,7 @@ function BlogPost() {
       </Link>
       </button>
 
-      <article className="prose-base prose-invert prose-zinc mt-8 max-w-none text-justify">
+      <article className="prose-base prose-invert prose-zinc prose-ul:list-disc prose-strong:font-semibold mt-8 max-w-none text-justify">
         <ReactMarkdown
           remarkPlugins={[remarkGfm, remarkMath]}
           rehypePlugins={[rehypeHighlight, rehypeKatex]}
