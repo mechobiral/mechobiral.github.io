@@ -7,11 +7,11 @@ function NavBar() {
 
   return (
     <>
-      <nav className="py-10 px-10 sm:px-16 flex justify-between items-center align-middle">
+      <nav className="px-8 py-8 md:px-20 sm:py-10 flex justify-between items-center align-middle">
         {/* Left Portion */}
         <div>
           <Link to="/" className="hover:no-underline">
-            <h1 className="text-xl md:text-2xl text-zinc-200 hover:text-zinc-100 font-fancy">Mehedi Rahman Mahi</h1>
+            <h1 className="text-lg md:text-xl text-zinc-200 hover:text-zinc-100 font-fancy">Mehedi Rahman Mahi</h1>
           </Link>
           {/* <h3 className="">Engineer, FOSS Enthusiast</h3> */}
         </div>

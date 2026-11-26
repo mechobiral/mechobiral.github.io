@@ -19,7 +19,7 @@ function BlogPost() {
   }
 
   return (
-    <main className="md:w-2xl lg:w-3xl mx-auto px-12 py-6 md:py-8">
+    <main className="md:w-2xl lg:w-3xl mx-auto px-8 sm:px-12 py-6 md:py-8 px-8 sm:px-12">
       <button>
       <Link to="/blog">
         <ChevronLeft
@@ -29,7 +29,7 @@ function BlogPost() {
       </Link>
       </button>
 
-      <article className="prose-base prose-invert prose-zinc prose-ul:list-disc prose-strong:font-semibold mt-8 max-w-none text-justify">
+      <article className="prose-sm sm:prose-base prose-invert prose-zinc prose-ul:list-disc prose-strong:font-semibold mt-8 max-w-none text-justify">
         <ReactMarkdown
           remarkPlugins={[remarkGfm, remarkMath]}
           rehypePlugins={[rehypeHighlight, rehypeKatex]}
